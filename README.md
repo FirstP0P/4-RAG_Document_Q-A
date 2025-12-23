@@ -105,7 +105,7 @@ This function (`rag_chain`) defines the logic for answering questions.
 1. Place your PDFs in a folder named `research_papers`.
 2. Run the Streamlit app:
 ```bash
-streamlit run app.py
+streamlit run app_huggingfaceembedding.py
 ```
 
 
